@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Simple global tweaks (kept minimal for beginners) */
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Liberation Sans",
+    sans-serif;
+}
+
